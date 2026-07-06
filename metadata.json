@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Chemistry Simulation",
+  "description": "Mô phỏng tương tác quá trình hình thành liên kết cộng hóa trị trong các phân tử H₂, O₂, N₂, Cl₂, NH₃, H₂O, CO₂, H₂S, CH₄ với hiệu ứng quỹ đạo electron 3D-like sinh động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
